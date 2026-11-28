@@ -44199,6 +44199,9 @@
 	<programme channel="newtv超级体育" start="20261129053000 +0800" stop="20261129060000 +0800">
 		<title lang="zh">实况录像-2026年射箭世界杯 中国站 2</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261129060000 +0800" stop="20261129063000 +0800">
+		<title lang="zh">健身动起来</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -44820,6 +44823,9 @@
 	<programme channel="newtv金牌综艺" start="20261129051200 +0800" stop="20261129055700 +0800">
 		<title lang="zh">20_雾都魅影</title>
 	</programme>
+	<programme channel="newtv金牌综艺" start="20261129055700 +0800" stop="20261129062700 +0800">
+		<title lang="zh">徽封贡酒好物推荐</title>
+	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
 	</channel>
@@ -45093,5 +45099,4 @@
 	<programme channel="求索纪录" start="20261129220000 +0800" stop="20261129235900 +0800">
 		<title lang="zh">精彩节目</title>
 	</programme>
-
 </tv>
