@@ -16659,6 +16659,9 @@
 	<programme channel="咪咕综合体育" start="20261212144500 +0800" stop="20261212162500 +0800">
 		<title lang="zh">当燃CBA-26/27赛季常规赛第9轮 新疆广汇能源-上海久事</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261212163000 +0800" stop="20261212172000 +0800">
+		<title lang="zh">欧陆足球版图-英超特辑</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -56304,6 +56307,12 @@
 	<programme channel="newtv超级体育" start="20261212143500 +0800" stop="20261212153500 +0800">
 		<title lang="zh">实况录像-2026/2027赛季速度滑冰世界杯 挪威斯塔万格站 多项决赛（录播）1</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261212153500 +0800" stop="20261212163000 +0800">
+		<title lang="zh">实况录像-2026年世界职业拳王争霸赛 14</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261212163000 +0800" stop="20261212173000 +0800">
+		<title lang="zh">实况录像-2026年世界泳联短池游泳锦标赛 1</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -56339,6 +56348,9 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261212144300 +0800" stop="20261212155300 +0800">
 		<title lang="zh">新封神之二郎神</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261212155300 +0800" stop="20261212165600 +0800">
+		<title lang="zh">特勤精英之逃出生天</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -56408,6 +56420,9 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261212152100 +0800" stop="20261212160800 +0800">
 		<title lang="zh">29_主角</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261212160800 +0800" stop="20261212165300 +0800">
+		<title lang="zh">25_米良与麦青</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -57030,6 +57045,12 @@
 	<programme channel="newtv金牌综艺" start="20261212151600 +0800" stop="20261212154600 +0800">
 		<title lang="zh">珍膳私享特膳粉第十期</title>
 	</programme>
+	<programme channel="newtv金牌综艺" start="20261212154600 +0800" stop="20261212162800 +0800">
+		<title lang="zh">23_惊蛰</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261212162800 +0800" stop="20261212170800 +0800">
+		<title lang="zh">礼贡堂五十二味茯湿丸</title>
+	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
 	</channel>
@@ -57381,5 +57402,4 @@
 	<programme channel="求索纪录" start="20261212220000 +0800" stop="20261212235900 +0800">
 		<title lang="zh">精彩节目</title>
 	</programme>
-
 </tv>
