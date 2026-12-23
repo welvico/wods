@@ -15954,6 +15954,9 @@
 	<programme channel="咪咕综合体育" start="20261224041500 +0800" stop="20261224050000 +0800">
 		<title lang="zh">英超精华-26/27赛季英超第10轮</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261224050500 +0800" stop="20261224064500 +0800">
+		<title lang="zh">中超来噜-2026赛季中超 第10轮 山东泰山-上海申花</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -15968,6 +15971,9 @@
 	</programme>
 	<programme channel="咪咕足球" start="20261224040500 +0800" stop="20261224060500 +0800">
 		<title lang="zh">UFC格斗之夜287期 主赛</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261224060500 +0800" stop="20261224061500 +0800">
+		<title lang="zh">频道宣传</title>
 	</programme>
 	<channel id="四大名著剧场">
 		<display-name lang="zh">四大名著剧场</display-name>
@@ -48291,6 +48297,9 @@
 	<programme channel="newtv超级综艺" start="20261224032800 +0800" stop="20261224051800 +0800">
 		<title lang="zh">影视留声机</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261224051800 +0800" stop="20261224063400 +0800">
+		<title lang="zh">奇境音乐会</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -48306,6 +48315,12 @@
 	<programme channel="newtv超级体育" start="20261224040000 +0800" stop="20261224053000 +0800">
 		<title lang="zh">实况录像-2026年世界田联钻石联赛 洛桑站</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261224053000 +0800" stop="20261224060000 +0800">
+		<title lang="zh">实况录像-2026年射箭世界杯 中国站 3</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261224060000 +0800" stop="20261224063000 +0800">
+		<title lang="zh">2026/2027英格兰足球超级联赛-第9轮集锦</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -48317,6 +48332,12 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261224030400 +0800" stop="20261224043600 +0800">
 		<title lang="zh">侠路相逢</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261224043600 +0800" stop="20261224055400 +0800">
+		<title lang="zh">兵临城下-虎贲</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261224055400 +0800" stop="20261224070500 +0800">
+		<title lang="zh">逆时救援</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -48341,6 +48362,12 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261224043000 +0800" stop="20261224051200 +0800">
 		<title lang="zh">25_什刹海</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261224051200 +0800" stop="20261224055300 +0800">
+		<title lang="zh">26_什刹海</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261224055300 +0800" stop="20261224063500 +0800">
+		<title lang="zh">27_什刹海</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -48912,6 +48939,12 @@
 	<programme channel="newtv金牌综艺" start="20261224041700 +0800" stop="20261224044700 +0800">
 		<title lang="zh">珍膳私享特膳粉11期</title>
 	</programme>
+	<programme channel="newtv金牌综艺" start="20261224044700 +0800" stop="20261224053200 +0800">
+		<title lang="zh">04_风声</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261224053200 +0800" stop="20261224061800 +0800">
+		<title lang="zh">14_无间（4K）</title>
+	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
 	</channel>
@@ -49263,5 +49296,4 @@
 	<programme channel="求索纪录" start="20261224220000 +0800" stop="20261224235900 +0800">
 		<title lang="zh">精彩节目</title>
 	</programme>
-
 </tv>
