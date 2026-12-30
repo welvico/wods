@@ -15774,6 +15774,9 @@
 	<programme channel="咪咕综合体育" start="20261231020000 +0800" stop="20261231034000 +0800">
 		<title lang="zh">当燃CBA-26/27赛季常规赛第9轮 福建晋江文旅-山西汾酒</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261231034500 +0800" stop="20261231061500 +0800">
+		<title lang="zh">英超赛场-26/27赛季 英超 第18轮 阿斯顿维拉-利物浦 直播</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -15785,6 +15788,12 @@
 	</programme>
 	<programme channel="咪咕足球" start="20261231023000 +0800" stop="20261231040000 +0800">
 		<title lang="zh">网球世界-2026WTA年终总决赛 女单半决赛 佩古拉-米拉b7安德列娃</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261231040000 +0800" stop="20261231040500 +0800">
+		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261231040500 +0800" stop="20261231063500 +0800">
+		<title lang="zh">小众项目-2026LGCT浪琴环球马术冠军赛 里森贝克站LGCT团体赛</title>
 	</programme>
 	<channel id="四大名著剧场">
 		<display-name lang="zh">四大名著剧场</display-name>
@@ -20822,6 +20831,117 @@
 	</programme>
 	<programme channel="崇左综合" start="20261231232400 +0800" stop="20261231235900 +0800">
 		<title lang="zh">午夜剧场</title>
+	</programme>
+	<channel id="常州新闻">
+		<display-name lang="zh">常州新闻</display-name>
+	</channel>
+	<programme channel="常州新闻" start="20261231060000 +0800" stop="20261231063000 +0800">
+		<title lang="zh">奇趣大自然</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231063000 +0800" stop="20261231070000 +0800">
+		<title lang="zh">传奇</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231070000 +0800" stop="20261231070100 +0800">
+		<title lang="zh">国歌</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231070100 +0800" stop="20261231073200 +0800">
+		<title lang="zh">常州新闻</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231073200 +0800" stop="20261231081000 +0800">
+		<title lang="zh">人文中国</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231081000 +0800" stop="20261231090000 +0800">
+		<title lang="zh">冷暖人间20分</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231090000 +0800" stop="20261231093000 +0800">
+		<title lang="zh">生活369</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231093000 +0800" stop="20261231103000 +0800">
+		<title lang="zh">社会写真</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231103000 +0800" stop="20261231111500 +0800">
+		<title lang="zh">养生堂</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231111500 +0800" stop="20261231113500 +0800">
+		<title lang="zh">广告专题</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231113500 +0800" stop="20261231114500 +0800">
+		<title lang="zh">联播常州</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231114500 +0800" stop="20261231120000 +0800">
+		<title lang="zh">广告专题</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231120000 +0800" stop="20261231123000 +0800">
+		<title lang="zh">常州新闻</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231123000 +0800" stop="20261231125000 +0800">
+		<title lang="zh">广告专题</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231125000 +0800" stop="20261231133000 +0800">
+		<title lang="zh">世界多美丽</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231133000 +0800" stop="20261231145000 +0800">
+		<title lang="zh">活力剧场1</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231145000 +0800" stop="20261231160000 +0800">
+		<title lang="zh">活力剧场2</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231160000 +0800" stop="20261231161000 +0800">
+		<title lang="zh">广告专题</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231161000 +0800" stop="20261231163000 +0800">
+		<title lang="zh">动画片</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231163000 +0800" stop="20261231164000 +0800">
+		<title lang="zh">联播常州</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231164000 +0800" stop="20261231171000 +0800">
+		<title lang="zh">我是大医生</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231171000 +0800" stop="20261231172300 +0800">
+		<title lang="zh">广告专题</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231172300 +0800" stop="20261231172400 +0800">
+		<title lang="zh">节目预告</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231172400 +0800" stop="20261231180000 +0800">
+		<title lang="zh">奇趣大自然</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231180000 +0800" stop="20261231183000 +0800">
+		<title lang="zh">人文中国</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231183000 +0800" stop="20261231190000 +0800">
+		<title lang="zh">常州新闻</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231190000 +0800" stop="20261231193300 +0800">
+		<title lang="zh">转播央视新闻联播</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231193300 +0800" stop="20261231194000 +0800">
+		<title lang="zh">天气预报</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231194000 +0800" stop="20261231203000 +0800">
+		<title lang="zh">黄金剧场(1)</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231203000 +0800" stop="20261231212000 +0800">
+		<title lang="zh">黄金剧场(2)</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231212000 +0800" stop="20261231215000 +0800">
+		<title lang="zh">常州新闻</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231215000 +0800" stop="20261231220000 +0800">
+		<title lang="zh">常州高新区新闻</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231220000 +0800" stop="20261231221500 +0800">
+		<title lang="zh">联播常州</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231221500 +0800" stop="20261231223000 +0800">
+		<title lang="zh">生活369</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231223000 +0800" stop="20261231231500 +0800">
+		<title lang="zh">社会写真</title>
+	</programme>
+	<programme channel="常州新闻" start="20261231231500 +0800" stop="20261231060000 +0800">
+		<title lang="zh">结束</title>
 	</programme>
 	<channel id="平顶山1新闻综合">
 		<display-name lang="zh">平顶山1新闻综合</display-name>
@@ -48381,6 +48501,12 @@
 	<programme channel="newtv超级综艺" start="20261231020700 +0800" stop="20261231025300 +0800">
 		<title lang="zh">19_亲爱的，你在哪里</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261231025300 +0800" stop="20261231033900 +0800">
+		<title lang="zh">20_亲爱的，你在哪里</title>
+	</programme>
+	<programme channel="newtv超级综艺" start="20261231033900 +0800" stop="20261231051900 +0800">
+		<title lang="zh">影视留声机</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -48393,6 +48519,9 @@
 	<programme channel="newtv超级体育" start="20261231023600 +0800" stop="20261231040000 +0800">
 		<title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第18轮 上海久事—山东高速</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261231040000 +0800" stop="20261231053000 +0800">
+		<title lang="zh">实况录像-2026年世界田联钻石联赛 罗马站</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -48401,6 +48530,12 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261231022900 +0800" stop="20261231035900 +0800">
 		<title lang="zh">鲨卷风2</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261231035900 +0800" stop="20261231051200 +0800">
+		<title lang="zh">鲁班四杰之伏龙海眼</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261231051200 +0800" stop="20261231070700 +0800">
+		<title lang="zh">侵占</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -48413,6 +48548,18 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261231020700 +0800" stop="20261231025300 +0800">
 		<title lang="zh">15_玫瑰的故事</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261231025300 +0800" stop="20261231033800 +0800">
+		<title lang="zh">16_玫瑰的故事</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261231033800 +0800" stop="20261231042300 +0800">
+		<title lang="zh">17_玫瑰的故事</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261231042300 +0800" stop="20261231050900 +0800">
+		<title lang="zh">11_小城大事</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261231050900 +0800" stop="20261231055400 +0800">
+		<title lang="zh">12_小城大事</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -48978,6 +49125,18 @@
 	<programme channel="newtv金牌综艺" start="20261231023100 +0800" stop="20261231031600 +0800">
 		<title lang="zh">37_风声</title>
 	</programme>
+	<programme channel="newtv金牌综艺" start="20261231031600 +0800" stop="20261231034600 +0800">
+		<title lang="zh">珍膳私享特膳粉13期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261231034600 +0800" stop="20261231043000 +0800">
+		<title lang="zh">38_风声</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261231043000 +0800" stop="20261231050000 +0800">
+		<title lang="zh">珍膳私享特膳粉13期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261231050000 +0800" stop="20261231054500 +0800">
+		<title lang="zh">01_天堑1949</title>
+	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
 	</channel>
@@ -49329,5 +49488,4 @@
 	<programme channel="求索纪录" start="20261231220000 +0800" stop="20261231235900 +0800">
 		<title lang="zh">精彩节目</title>
 	</programme>
-
 </tv>
